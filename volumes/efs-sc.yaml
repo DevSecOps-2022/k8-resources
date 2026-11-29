@@ -8,3 +8,4 @@ parameters:
   fileSystemId: fs-0eb141d2eca7b45bc
   directoryPerms: "700"
   basePath: "/roboshop-dev" 
+  reclaimPolicy: Retain
