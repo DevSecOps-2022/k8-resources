@@ -20,7 +20,7 @@ spec:
 apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:
-  name: efs-claim
+  name: efs-static
 spec:
   accessModes:
     - ReadWriteMany
@@ -43,4 +43,4 @@ spec:
   volumes:
   - name: efs-static
     persistentVolumeClaim:
-      claimName: efs-claim
+      claimName: efs-static
