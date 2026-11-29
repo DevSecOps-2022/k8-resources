@@ -4,6 +4,7 @@ metadata:
   name: efs-sc-dynamic
 provisioner: efs.csi.aws.com
 parameters:
+  name: roboshop-dev
   provisioningMode: efs-ap
   fileSystemId: fs-0eb141d2eca7b45bc
   directoryPerms: "700"
